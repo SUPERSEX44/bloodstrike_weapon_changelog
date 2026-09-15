@@ -3,9 +3,9 @@
   "nombre": "Kag-6",
   "categoria": "Rifle de Asalto",
   "dano": {
-    "cabeza": 28,
-    "torso": 21,
-    "extremidades": 21
+    "cabeza": 30,
+    "torso": 23,
+    "extremidades": 22
   },
   "cadencia": 63,
   "retroceso": 46,
@@ -15,7 +15,7 @@
     "apuntando": 27,
     "cadera": 28
   },
-  "notas": "Nada relevante, solo que pasó de 26 a 28 de daño a la cabeza.",
+  "notas": "Todo las pruebas se realizaron sin ningún accesorio.",
   "actualizado": {
     "fecha": "2026-09-07",
     "por": "SUPERS3X44"
@@ -118,6 +118,26 @@
         "precision": {
           "apuntando": 0,
           "cadera": 0
+        }
+      }
+    },
+    {
+      "fecha": "2026-09",
+      "tipo": "buff",
+      "titulo": "Mejora de daño",
+      "estadisticas": {
+        "dano": {
+          "cabeza": 30,
+          "torso": 23,
+          "extremidades": 22
+        },
+        "cadencia": 63,
+        "retroceso": 46,
+        "movilidad": 60,
+        "alcance": 25,
+        "precision": {
+          "apuntando": 27,
+          "cadera": 28
         }
       }
     }

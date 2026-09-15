@@ -16,6 +16,8 @@ Para ser participe envíame un MD a mi [Discord](https://discord.com/invite/66wM
 + A hora se mostrará una imagen del arma junto a su nombre en la grilla.
 + Se han agregado todas las armas del juego con sus respectivas categorías aún sin sus datos exactos.
 + Se agregaron las categorías 'Pistolas' y 'Lanzadores' en el editor integrado
++ Ajeno al proyecto, cómo archivo de consulta se agregó un archivo `.md` con todas las actualizciones conocidas de bloodstrike.
 
 ## Bugs conocidos por parchear.
+
 + Falta algunas armas o en las imágenes aparecen con accesorios.
