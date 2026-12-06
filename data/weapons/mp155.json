@@ -3,22 +3,103 @@
   "nombre": "MP155",
   "categoria": "Escopeta",
   "dano": {
-    "cabeza": 0,
-    "torso": 0,
-    "extremidades": 0
+    "cabeza": 45,
+    "torso": 40,
+    "extremidades": 40
   },
-  "cadencia": 0,
-  "retroceso": 0,
-  "movilidad": 0,
-  "alcance": 0,
+  "cadencia": 6,
+  "retroceso": 13,
+  "movilidad": 58,
+  "alcance": 4,
   "precision": {
-    "apuntando": 0,
-    "cadera": 0
+    "apuntando": 13,
+    "cadera": 10
   },
-  "notas": "Pendiente de completar.",
+  "notas": "Pendiente de completar daño de torso y extremidades",
   "actualizado": {
-    "fecha": "",
-    "por": ""
+    "fecha": "2026-09-17",
+    "por": "SUPERS3X"
   },
-  "historial": []
+  "historial": [
+    {
+      "fecha": "2023-11",
+      "tipo": "ajuste",
+      "titulo": "ADS y disparo optimizados (dispara al soltar el gatillo)",
+      "estadisticas": {
+        "dano": {
+          "cabeza": 0,
+          "torso": 0,
+          "extremidades": 0
+        },
+        "cadencia": 0,
+        "retroceso": 0,
+        "movilidad": 0,
+        "alcance": 0,
+        "precision": {
+          "apuntando": 0,
+          "cadera": 0
+        }
+      }
+    },
+    {
+      "fecha": "2023-12",
+      "tipo": "ajuste",
+      "titulo": "se añadió modo de disparo por ráfaga",
+      "estadisticas": {
+        "dano": {
+          "cabeza": 0,
+          "torso": 0,
+          "extremidades": 0
+        },
+        "cadencia": 0,
+        "retroceso": 0,
+        "movilidad": 0,
+        "alcance": 0,
+        "precision": {
+          "apuntando": 0,
+          "cadera": 0
+        }
+      }
+    },
+    {
+      "fecha": "2024-04",
+      "tipo": "nerf",
+      "titulo": "ya no rematan de un tiro a enemigos con vida completa y armadura azul o superior",
+      "estadisticas": {
+        "dano": {
+          "cabeza": 0,
+          "torso": 0,
+          "extremidades": 0
+        },
+        "cadencia": 0,
+        "retroceso": 0,
+        "movilidad": 0,
+        "alcance": 0,
+        "precision": {
+          "apuntando": 0,
+          "cadera": 0
+        }
+      }
+    },
+    {
+      "fecha": "2024-04",
+      "tipo": "nerf",
+      "titulo": "mantiene ráfaga fuerte de corta distancia, pero se reduce su desempeño a distancia",
+      "estadisticas": {
+        "dano": {
+          "cabeza": 0,
+          "torso": 0,
+          "extremidades": 0
+        },
+        "cadencia": 0,
+        "retroceso": 0,
+        "movilidad": 0,
+        "alcance": 10,
+        "precision": {
+          "apuntando": 0,
+          "cadera": 0
+        }
+      }
+    }
+  ]
 }

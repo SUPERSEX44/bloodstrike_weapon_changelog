@@ -3,68 +3,68 @@
   "nombre": "AK-47",
   "categoria": "Rifle de Asalto",
   "dano": {
-    "cabeza": 48,
+    "cabeza": 45,
     "torso": 32,
     "extremidades": 26
   },
-  "cadencia": 52,
-  "retroceso": 68,
-  "movilidad": 48,
-  "alcance": 72,
+  "cadencia": 38,
+  "retroceso": 32,
+  "movilidad": 60,
+  "alcance": 35,
   "precision": {
-    "apuntando": 78,
-    "cadera": 30
+    "apuntando": 28,
+    "cadera": 16
   },
-  "notas": "Datos de ejemplo para mostrar el formato — reemplazar por los valores reales.",
+  "notas": "NT: Modificar los valores sólo con el cañon M-Lock.",
   "actualizado": {
     "fecha": "2026-09-06",
     "por": "SUPERS3X44"
   },
   "historial": [
     {
-      "fecha": "2023-06",
+      "fecha": "2023-11",
       "tipo": "buff",
-      "titulo": "Aumento de dano a media distancia",
+      "titulo": "Aumento de daño a la cabeza y nerfeo a los fusiles en general.",
       "estadisticas": {
         "dano": {
-          "cabeza": 40,
-          "torso": 26,
-          "extremidades": 20
+          "cabeza": 45,
+          "torso": 30,
+          "extremidades": 26
         },
-        "cadencia": 48,
-        "retroceso": 70,
-        "movilidad": 45,
-        "alcance": 60,
-        "precision": {
-          "apuntando": 70,
-          "cadera": 25
+          "cadencia": 38,
+          "retroceso": 32,
+          "movilidad": 60,
+          "alcance": 35,
+          "precision": {
+          "apuntando": 28,
+          "cadera": 16
         }
       }
     },
     {
-      "fecha": "2024-01",
+      "fecha": "2025-09",
       "tipo": "buff",
-      "titulo": "Mejora de cadencia y movilidad",
+      "titulo": "Aumento de daño al torso",
       "estadisticas": {
         "dano": {
-          "cabeza": 44,
-          "torso": 29,
-          "extremidades": 23
+          "cabeza": 45,
+          "torso": 32,
+          "extremidades": 26
         },
-        "cadencia": 50,
-        "retroceso": 69,
-        "movilidad": 47,
-        "alcance": 66,
-        "precision": {
-          "apuntando": 74,
-          "cadera": 28
+      "cadencia": 38,
+      "retroceso": 32,
+      "movilidad": 60,
+      "alcance": 35,
+      "precision": {
+        "apuntando": 28,
+        "cadera": 16
         }
       }
     },
     {
-      "fecha": "2024-12",
-      "tipo": "nerf",
-      "titulo": "Reduccion de cadencia y alcance por dominancia en el meta",
+      "fecha": "2026-08",
+      "tipo": "ajuste",
+      "titulo": "Adición del cañón M-Lock, reduce la cadencia y aumenta el control de retroceso",
       "estadisticas": {
         "dano": {
           "cabeza": 44,

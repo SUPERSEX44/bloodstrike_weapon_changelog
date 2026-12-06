@@ -3,9 +3,9 @@
   "nombre": "Desert Eagle",
   "categoria": "Pistolas",
   "dano": {
-    "cabeza": 0,
-    "torso": 0,
-    "extremidades": 0
+    "cabeza": 100,
+    "torso": 83,
+    "extremidades": 60
   },
   "cadencia": 0,
   "retroceso": 0,
@@ -17,8 +17,69 @@
   },
   "notas": "Pendiente de completar.",
   "actualizado": {
-    "fecha": "",
-    "por": ""
+    "fecha": "2026-09-17",
+    "por": "SUPERS3X"
   },
-  "historial": []
+  "historial": [
+    {
+      "fecha": "2023-11",
+      "tipo": "ajuste",
+      "titulo": "retroceso reducido levemente, precisión a larga distancia equilibrada",
+      "estadisticas": {
+        "dano": {
+          "cabeza": 0,
+          "torso": 0,
+          "extremidades": 0
+        },
+        "cadencia": 0,
+        "retroceso": 0,
+        "movilidad": 0,
+        "alcance": 0,
+        "precision": {
+          "apuntando": 0,
+          "cadera": 0
+        }
+      }
+    },
+    {
+      "fecha": "2023-11",
+      "tipo": "ajuste",
+      "titulo": "alcance reducido",
+      "estadisticas": {
+        "dano": {
+          "cabeza": 0,
+          "torso": 0,
+          "extremidades": 0
+        },
+        "cadencia": 0,
+        "retroceso": 0,
+        "movilidad": 0,
+        "alcance": 0,
+        "precision": {
+          "apuntando": 0,
+          "cadera": 0
+        }
+      }
+    },
+    {
+      "fecha": "2024-03",
+      "tipo": "nerf",
+      "titulo": "Primer nerfeo significativo. (Los cañones compensan el daño nerfeado)",
+      "estadisticas": {
+        "dano": {
+          "cabeza": 100,
+          "torso": 83,
+          "extremidades": 60
+        },
+        "cadencia": 0,
+        "retroceso": 0,
+        "movilidad": 0,
+        "alcance": 0,
+        "precision": {
+          "apuntando": 0,
+          "cadera": 0
+        }
+      }
+    }
+  ]
 }
